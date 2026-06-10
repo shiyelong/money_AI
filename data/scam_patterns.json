@@ -1,0 +1,113 @@
+{
+  "description": "预设骗局特征库，Agent 会自学习扩充",
+  "patterns": [
+    {
+      "id": "upfront_payment",
+      "name": "先付钱/押金",
+      "keywords": ["押金", "保证金", "报名费", "手续费", "预付", "先付", "定金", "deposit", "upfront", "registration fee"],
+      "severity": "critical",
+      "rules": [
+        "要求先付任何形式的费用才能接单",
+        "pay before work",
+        "需缴纳保证金才能提现"
+      ]
+    },
+    {
+      "id": "too_good_to_be_true",
+      "name": "离谱高回报",
+      "keywords": ["日入过万", "躺赚", "被动收入", "稳赚不赔", "保本保息", "100% 收益", "无风险", "guaranteed return"],
+      "severity": "high",
+      "rules": [
+        "承诺远超市场平均水平的回报率",
+        "guaranteed high return with no risk",
+        "收益高于银行理财 5 倍以上且声称无风险"
+      ]
+    },
+    {
+      "id": "identity_evasion",
+      "name": "身份模糊/拒绝验证",
+      "keywords": ["不能视频", "不方便透露", "隐私原因", "先做了再说", "trust me"],
+      "severity": "high",
+      "rules": [
+        "拒绝提供真实姓名/公司信息",
+        "no verifiable identity",
+        "只能通过特定加密聊天软件沟通"
+      ]
+    },
+    {
+      "id": "urgent_pressure",
+      "name": "制造紧迫感",
+      "keywords": ["限时优惠", "最后一天", "错过今天", "仅此一次", "limited time", "act now", "only today"],
+      "severity": "medium",
+      "rules": [
+        "催促立即做决定，不给思考时间",
+        "pressure to act immediately without due diligence"
+      ]
+    },
+    {
+      "id": "sensitive_info",
+      "name": "索要敏感信息",
+      "keywords": ["密码", "验证码", "身份证照片", "银行卡密码", "CVV", "private key", "seed phrase"],
+      "severity": "critical",
+      "rules": [
+        "索要任何密码、私钥、验证码",
+        "ask for password or 2FA code",
+        "要求提供银行卡密码而非卡号"
+      ]
+    },
+    {
+      "id": "off_platform",
+      "name": "引导到平台外交易",
+      "keywords": ["加微信", "加 QQ", "私聊", "私下交易", "不走平台", "outside platform"],
+      "severity": "high",
+      "rules": [
+        "引导离开正规交易平台私下沟通",
+        "move conversation off platform",
+        "拒绝使用平台担保交易"
+      ]
+    },
+    {
+      "id": "fake_payment",
+      "name": "虚假付款证明",
+      "keywords": ["转账截图", "已付款但没到账", "银行延迟", "跨行到账慢", "payment screenshot"],
+      "severity": "critical",
+      "rules": [
+        "发送付款截图但实际未到账",
+        "fake payment confirmation",
+        "声称已付款但要求先交付再等款到"
+      ]
+    },
+    {
+      "id": "overpayment_scam",
+      "name": "超额付款退款骗局",
+      "keywords": ["多付了", "退差价", "退款到另一个账户"],
+      "severity": "critical",
+      "rules": [
+        "支付金额远超约定金额，要求退差价",
+        "overpayment and request refund"
+      ]
+    },
+    {
+      "id": "phishing_link",
+      "name": "钓鱼链接/附件",
+      "keywords": ["点击链接", "下载文件", "安装软件", "login via link"],
+      "severity": "critical",
+      "rules": [
+        "发送可疑链接要求登录",
+        "suspicious attachment or link",
+        "要求安装特定软件才能接单"
+      ]
+    },
+    {
+      "id": "free_work",
+      "name": "试稿/免费劳动",
+      "keywords": ["试稿", "测试单", "看看水平", "先做个 demo", "trial task", "test project"],
+      "severity": "medium",
+      "rules": [
+        "要求先完成完整工作作为'测试'",
+        "significant work required as trial",
+        "多个'测试'任务且从未有正式订单"
+      ]
+    }
+  ]
+}

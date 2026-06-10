@@ -1,0 +1,4 @@
+# GB10 Self-Survival Agent — 依赖
+# 标准库已覆盖大部分功能；外部依赖只有 Playwright（浏览器自动化）。
+
+playwright>=1.40.0

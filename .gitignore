@@ -1,0 +1,38 @@
+# ── Secrets (NEVER commit) ──
+.env
+.env.local
+*.key
+*.pem
+secrets.json
+
+# ── Python ──
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# ── Virtual envs ──
+.venv/
+venv/
+env/
+
+# ── Runtime data / generated output ──
+data/*.db
+data/*.db-wal
+data/*.db-shm
+workspace/
+deliverables/
+*.log
+
+# ── OS / editor ──
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp

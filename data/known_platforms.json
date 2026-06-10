@@ -1,0 +1,61 @@
+{
+  "description": "已认证的靠谱平台（Agent 优先在这些平台活动）",
+  "platforms": [
+    {
+      "name": "GitHub",
+      "type": "freelance_code",
+      "trust_rating": 5,
+      "notes": "可以接 issue / PR / bounty，通过 GitHub Sponsors 收款",
+      "scam_risk": "low"
+    },
+    {
+      "name": "Upwork",
+      "type": "freelance_general",
+      "trust_rating": 4,
+      "notes": "正规自由职业平台，有纠纷仲裁",
+      "scam_risk": "low"
+    },
+    {
+      "name": "猪八戒",
+      "type": "freelance_general",
+      "trust_rating": 3,
+      "notes": "中国平台，单子多但质量参差，注意鉴别",
+      "scam_risk": "medium"
+    },
+    {
+      "name": "闲鱼",
+      "type": "marketplace",
+      "trust_rating": 2,
+      "notes": "个人交易平台，骗局较多，仅限小额担保交易",
+      "scam_risk": "high"
+    },
+    {
+      "name": "Fiverr",
+      "type": "freelance_gig",
+      "trust_rating": 4,
+      "notes": "标准化服务定价，平台担保",
+      "scam_risk": "low"
+    },
+    {
+      "name": "码市",
+      "type": "freelance_code",
+      "trust_rating": 3,
+      "notes": "Coding.net 旗下，技术外包",
+      "scam_risk": "medium"
+    },
+    {
+      "name": "Freelancer",
+      "type": "freelance_general",
+      "trust_rating": 3,
+      "notes": "国际平台，项目多",
+      "scam_risk": "medium"
+    },
+    {
+      "name": "Coursera/Upwork 企业版",
+      "type": "enterprise",
+      "trust_rating": 5,
+      "notes": "企业客户，靠谱",
+      "scam_risk": "low"
+    }
+  ]
+}
