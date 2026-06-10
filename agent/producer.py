@@ -179,14 +179,24 @@ def _write_manifest(out_dir: Path, kind: str, topic: str, meta: dict):
     if isinstance(steps, str):
         steps = [steps]
 
+    # 元数据为空时给出合理兜底，保证发布信息始终可用
+    if not platforms:
+        platforms = (["掘金", "CSDN", "知乎"] if kind == "article"
+                     else ["GitHub", "掘金"])
+    if not tags:
+        tags = [w for w in re.split(r"[\s，,、:：]+", topic) if len(w) > 1][:5] or ["技术"]
+    est_value = meta.get("est_value") or ("50-300 元（稿费+激励+涨粉）"
+                                          if kind == "article" else "开源涨粉 / 付费下载 30-200 元")
+    summary = meta.get("summary") or title
+
     manifest = {
         "kind": kind,
         "title": title,
         "topic": topic,
         "tags": tags,
         "platforms": platforms,
-        "est_value": meta.get("est_value", "待评估"),
-        "summary": meta.get("summary", ""),
+        "est_value": est_value,
+        "summary": summary,
         "status": "ready_to_publish",
         "created_at": datetime.now().isoformat(),
     }
